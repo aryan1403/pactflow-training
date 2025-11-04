@@ -1,0 +1,22 @@
+{
+  "name": "pactflow",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "chai": "^6.2.0",
+    "express": "^5.1.0",
+    "path": "^0.12.7"
+  },
+  "devDependencies": {
+    "@pact-foundation/pact": "^16.0.2",
+    "@pact-foundation/pact-node": "^10.18.0"
+  }
+}
